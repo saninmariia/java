@@ -1,0 +1,5 @@
+Java is a programming language.
+Object oriented programming is useful.
+Input and output streams allow programs to read and write data.
+Generics provide type safety.
+This is our fifth laboratory work.
