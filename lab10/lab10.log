@@ -1,0 +1,104 @@
+Dec 04, 2026 6:44:19 PM lab10.LoggingConfig initialize
+INFO: Logging initialized.
+Dec 04, 2026 6:44:19 PM lab10.lab10 main
+INFO: Lab10 started.
+Dec 04, 2026 6:44:19 PM lab10.ZooApplication createZoo
+FINE: Creating animal cages.
+Dec 04, 2026 6:44:19 PM lab10.ZooApplication createZoo
+INFO: Zoo created with 7 animals.
+Dec 04, 2026 6:44:19 PM lab10.ZooApplication <init>
+INFO: Zoo application initialized.
+Dec 04, 2026 6:44:56 PM lab10.lab10 main
+FINE: Main menu option: 1
+Dec 04, 2026 6:44:56 PM lab10.lab10 main
+INFO: Reflection demonstration started.
+Dec 04, 2026 10:23:24 PM lab10.lab10 main
+INFO: Reflection demonstration completed.
+Dec 04, 2026 10:24:18 PM lab10.lab10 main
+FINE: Main menu option: 0
+Dec 04, 2026 10:24:18 PM lab10.lab10 main
+INFO: Lab10 finished.
+Dec 04, 2026 10:24:34 PM lab10.LoggingConfig initialize
+INFO: Logging initialized.
+Dec 04, 2026 10:24:34 PM lab10.lab10 main
+INFO: Lab10 started.
+Dec 04, 2026 10:24:34 PM lab10.ZooApplication createZoo
+FINE: Creating animal cages.
+Dec 04, 2026 10:24:34 PM lab10.ZooApplication createZoo
+INFO: Zoo created with 7 animals.
+Dec 04, 2026 10:24:34 PM lab10.ZooApplication <init>
+INFO: Zoo application initialized.
+Dec 04, 2026 10:24:39 PM lab10.lab10 main
+FINE: Main menu option: 1
+Dec 04, 2026 10:24:39 PM lab10.lab10 main
+INFO: Reflection demonstration started.
+Dec 04, 2026 10:24:56 PM lab10.lab10 main
+INFO: Reflection demonstration completed.
+Dec 04, 2026 10:27:15 PM lab10.LoggingConfig initialize
+INFO: Logging initialized.
+Dec 04, 2026 10:27:15 PM lab10.lab10 main
+INFO: Lab10 started.
+Dec 04, 2026 10:27:15 PM lab10.ZooApplication createZoo
+FINE: Creating animal cages.
+Dec 04, 2026 10:27:15 PM lab10.ZooApplication createZoo
+INFO: Zoo created with 7 animals.
+Dec 04, 2026 10:27:15 PM lab10.ZooApplication <init>
+INFO: Zoo application initialized.
+Dec 04, 2026 10:27:17 PM lab10.lab10 main
+FINE: Main menu option: 1
+Dec 04, 2026 10:27:17 PM lab10.lab10 main
+INFO: Reflection demonstration started.
+Dec 04, 2026 10:27:31 PM lab10.lab10 main
+INFO: Reflection demonstration completed.
+Dec 04, 2026 10:27:45 PM lab10.lab10 main
+FINE: Main menu option: 0
+Dec 04, 2026 10:27:45 PM lab10.lab10 main
+INFO: Lab10 finished.
+Dec 04, 2026 10:30:36 PM lab10.LoggingConfig initialize
+INFO: Logging initialized.
+Dec 04, 2026 10:30:36 PM lab10.lab10 main
+INFO: Lab10 started.
+Dec 04, 2026 10:30:36 PM lab10.ZooApplication createZoo
+FINE: Creating animal cages.
+Dec 04, 2026 10:30:36 PM lab10.ZooApplication createZoo
+INFO: Zoo created with 7 animals.
+Dec 04, 2026 10:30:36 PM lab10.ZooApplication <init>
+INFO: Zoo application initialized.
+Dec 04, 2026 10:30:42 PM lab10.lab10 main
+FINE: Main menu option: 1
+Dec 04, 2026 10:30:42 PM lab10.lab10 main
+INFO: Reflection demonstration started.
+Dec 04, 2026 10:31:06 PM lab10.lab10 main
+INFO: Reflection demonstration completed.
+Dec 04, 2026 10:32:04 PM lab10.lab10 main
+FINE: Main menu option: 3
+Dec 04, 2026 10:32:04 PM lab10.LoggingConfig demonstrateLevels
+SEVERE: SEVERE demonstration
+Dec 04, 2026 10:32:04 PM lab10.LoggingConfig demonstrateLevels
+WARNING: WARNING demonstration
+Dec 04, 2026 10:32:04 PM lab10.LoggingConfig demonstrateLevels
+INFO: INFO demonstration
+Dec 04, 2026 10:32:04 PM lab10.LoggingConfig demonstrateLevels
+CONFIG: CONFIG demonstration
+Dec 04, 2026 10:32:04 PM lab10.LoggingConfig demonstrateLevels
+FINE: FINE demonstration
+Dec 04, 2026 10:33:43 PM lab10.lab10 main
+FINE: Main menu option: 2
+Dec 04, 2026 10:33:43 PM lab10.ZooApplication run
+INFO: Zoo menu opened.
+Dec 04, 2026 10:33:43 PM lab10.ZooApplication run
+FINE: Zoo menu option: 3
+Dec 04, 2026 10:33:43 PM lab10.ZooApplication run
+INFO: Zoo saved to zoo10.dat
+Dec 04, 2026 10:34:38 PM lab10.ZooApplication run
+FINE: Zoo menu option: 1
+Dec 04, 2026 10:34:38 PM lab10.ZooApplication run
+INFO: Zoo displayed.
+Dec 04, 2026 10:35:06 PM lab10.ZooApplication run
+FINE: Zoo menu option: 5
+Dec 04, 2026 10:35:08 PM lab10.lab10 selectLanguage
+INFO: Language changed to: uk
+Dec 04, 2026 10:35:12 PM lab10.ZooApplication run
+FINE: Zoo menu option: 1
+Dec 04, 2026 10:35:12 PM lab10.ZooApplication run
+INFO: Zoo displayed.
